@@ -63,7 +63,7 @@ npm run serve       # http://localhost:4176/
 
 Адрес для локальной проверки именно `localhost`: WebAuthn не принимает IP-адреса как rpId. При настроенном прокси добавьте `NO_PROXY=127.0.0.1,localhost`. Деплой идёт из CI (секреты репозитория `CLOUDFLARE_API_TOKEN` и `CLOUDFLARE_ACCOUNT_ID`).
 
-Лицензия: MIT. Сделано с помощью Claude.
+Лицензия: MIT.
 
 ---
 
@@ -71,6 +71,6 @@ npm run serve       # http://localhost:4176/
 
 **passkeys-kit** is a from-scratch WebAuthn (passkey) implementation for Cloudflare Workers with zero runtime dependencies: strict CBOR and COSE parsing (ES256, EdDSA, RS256), registration and authentication verification per W3C Level 3, one-time challenges, `__Host-` session cookies, CSRF protection, usernameless sign-in with discoverable credentials, and **clone detection** (a non-increasing signature counter locks the credential, and only after the signature verifies).
 
-Verified against the independent `@simplewebauthn/server` on 668 valid and corrupted responses (verdicts agree except deliberate stricter behavior on our side — the comparison found that SimpleWebAuthn accepts ECDSA signatures with a corrupted DER envelope), with the RFC 8949 vectors, fuzzing, ten manual mutations, a registration race test, and a real Chromium with a virtual CTAP2 authenticator (also against the live deployment after each deploy). Honest limits: attestation `none`/self-packed only, not tried on physical security keys, one Durable Object for the whole app, no account recovery. MIT licensed. Built with Claude.
+Verified against the independent `@simplewebauthn/server` on 668 valid and corrupted responses (verdicts agree except deliberate stricter behavior on our side — the comparison found that SimpleWebAuthn accepts ECDSA signatures with a corrupted DER envelope), with the RFC 8949 vectors, fuzzing, ten manual mutations, a registration race test, and a real Chromium with a virtual CTAP2 authenticator (also against the live deployment after each deploy). Honest limits: attestation `none`/self-packed only, not tried on physical security keys, one Durable Object for the whole app, no account recovery. MIT licensed.
 
 **Try it:** https://passkeys-kit.olegbelii4311.workers.dev/
