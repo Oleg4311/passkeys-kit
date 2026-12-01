@@ -5,7 +5,9 @@
   "type": "module",
   "license": "MIT",
   "description": "Вход по passkey (WebAuthn) на Cloudflare Workers: свой CBOR/COSE и проверка без зависимостей, сверка с SimpleWebAuthn",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "typecheck": "tsc --noEmit && tsc --noEmit -p worker",
     "test": "node --test test/*.test.ts",
@@ -24,5 +26,9 @@
     "miniflare": "4.20260730.0",
     "typescript": "^7.0.2",
     "wrangler": "^4.166.0"
+  },
+  "overrides": {
+    "undici": "^7.30.2",
+    "sharp": "^0.35.5"
   }
 }
