@@ -15,14 +15,14 @@
     "e2e": "playwright test"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@cloudflare/workers-types": "^5.20261121.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@cloudflare/workers-types": "^5.20261128.1",
     "@playwright/test": "^1.65.1",
     "@simplewebauthn/server": "14.1.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "miniflare": "4.20260730.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.0"
   }
 }
